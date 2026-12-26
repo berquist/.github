@@ -37,6 +37,12 @@
     {
       "matchUpdateTypes": ["minor", "patch", "pin", "digest"],
       "automerge": true
+    },
+    {
+      "description": "Pixi environments pin their Python minor versions on purpose",
+      "matchManagers": ["pixi"],
+      "matchDepNames": ["python"],
+      "enabled": false
     }
   ],
   "pre-commit": {
