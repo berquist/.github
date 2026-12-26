@@ -23,3 +23,8 @@ repos:
     rev: "0.33.2"
     hooks:
       - id: check-renovate
+  - repo: https://github.com/zizmorcore/zizmor-pre-commit
+    rev: v1.33.1
+    hooks:
+      - id: zizmor
+        args: [--no-progress, --persona=pedantic, --fix=all]
